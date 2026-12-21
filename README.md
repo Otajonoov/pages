@@ -1,0 +1,30 @@
+# Android 15 Puzzle support pages
+
+Static GitHub Pages files for `com.axiomgames.fifteen`.
+
+- `index.html`: entry page.
+- `privacy-policy.html`: policy for current Android implementation.
+- `support.html`: help and contact.
+- `styles.css`: shared styles, retaining the existing page palette.
+
+Expected project-site URLs:
+
+- https://otajonoov.github.io/pages/privacy-policy.html
+- https://otajonoov.github.io/pages/support.html
+
+These files are prepared locally. The URLs derive from the repository
+`Otajonoov/pages`; live publication and GitHub Pages settings must be verified
+separately. The Android release inputs live in sibling
+`axiom-hub/release/fifteen.toml`.
+
+Preview without publishing:
+
+```sh
+python3 -m http.server 4193 --bind 127.0.0.1
+```
+
+The photo/permission paragraph describes the M2 system picker implementation
+(single selected image, private copy, no broad media permissions).
+Store Data Safety review, publisher details and
+live publication remain part of M3/M6; the presence of these files is not store
+approval.
