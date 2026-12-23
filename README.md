@@ -73,3 +73,19 @@ internet, ads, purchases, account, analytics or crash reporting (Unity Connect
 services off); saves stay in `persistentDataPath/checkers/save.json` plus one
 `.bak`. Update these pages and Play Data Safety before releasing any build that
 changes this. The developer name and email are the 15 Puzzle values.
+
+## Chromaze (`chromaze/`)
+
+Pages for `com.axiomgames.chromaze`, sharing the root `styles.css`. English with
+an Uzbek section (`#uz`) on each page.
+
+- https://otajonoov.github.io/pages/chromaze/privacy-policy.html
+- https://otajonoov.github.io/pages/chromaze/support.html
+
+The text was checked on 2026-12-23 against the 1.0.0 (versionCode 1) AAB and
+source: the manifest requests no permissions; there is no internet, ads,
+real-money purchases, account, analytics or crash reporting (Unity Connect
+services off); saves stay in `persistentDataPath/standalone/chromaze/` with a
+backup. In-game coins have no money value. Update these pages and Play Data
+Safety before releasing any build that changes this. The developer name and
+email are the 15 Puzzle values. Verify the live URLs after pushing.
