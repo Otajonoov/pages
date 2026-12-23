@@ -58,3 +58,18 @@ account, analytics or crash reporting (Unity Connect services off); saves stay i
 `persistentDataPath/game2048/save.json` plus one `.bak`. Update these pages and
 Play Data Safety before releasing any build that changes this. The developer name
 and email are the 15 Puzzle values. Verify the live URLs after pushing.
+
+## Axiom Checkers (`checkers/`)
+
+Pages for `com.axiomgames.checkers`, sharing the root `styles.css`. English with
+an Uzbek section (`#uz`) on each page.
+
+- https://otajonoov.github.io/pages/checkers/privacy-policy.html
+- https://otajonoov.github.io/pages/checkers/support.html
+
+The text was checked on 2026-12-23 against the 1.0.0 (versionCode 2) AAB and
+source: the only permission is `android.permission.VIBRATE`; there is no
+internet, ads, purchases, account, analytics or crash reporting (Unity Connect
+services off); saves stay in `persistentDataPath/checkers/save.json` plus one
+`.bak`. Update these pages and Play Data Safety before releasing any build that
+changes this. The developer name and email are the 15 Puzzle values.
