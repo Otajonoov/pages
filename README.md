@@ -37,12 +37,14 @@ Uzbek section (`#uz`) on each page.
 - https://otajonoov.github.io/pages/xo/privacy-policy.html
 - https://otajonoov.github.io/pages/xo/support.html
 
-The text was checked on 2026-12-23 against the 1.0.0 AAB and source: the only
-permission is `android.permission.VIBRATE`; there is no internet, ads, purchases,
-account, analytics or crash reporting (Unity Connect services off); saves stay in
-`persistentDataPath/xo/save.json` plus one `.bak`. Update these pages and Play
-Data Safety before releasing any build that changes this. The developer name and
-email are the 15 Puzzle values. Verify the live URLs after pushing.
+The text was checked on 2026-12-24 against the development APK and source of the
+version after 1.0.0: one AdMob banner on the game page (UMP consent, child-directed
+treatment, no advertising-ID or Topics permission), no purchases, accounts, own
+analytics or crash reporting; saves stay in `persistentDataPath/xo/save.json` plus
+one `.bak`. The pages state that 1.0.0 has no ads and no network use. Check the
+permissions of the signed release and update Play's "Contains ads" and Data Safety
+answers with it. The developer name and email are the 15 Puzzle values. Verify the
+live URLs after pushing.
 
 ## Axiom 2048 (`2048/`)
 
