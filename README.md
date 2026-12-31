@@ -69,12 +69,15 @@ an Uzbek section (`#uz`) on each page.
 - https://otajonoov.github.io/pages/checkers/privacy-policy.html
 - https://otajonoov.github.io/pages/checkers/support.html
 
-The text was checked on 2026-12-23 against the 1.0.0 (versionCode 2) AAB and
-source: the only permission is `android.permission.VIBRATE`; there is no
-internet, ads, purchases, account, analytics or crash reporting (Unity Connect
-services off); saves stay in `persistentDataPath/checkers/save.json` plus one
-`.bak`. Update these pages and Play Data Safety before releasing any build that
-changes this. The developer name and email are the 15 Puzzle values.
+The text was written on 2026-12-29 for 1.1.0 from the source and the manifest of the
+development APK: AdMob banner, interstitial and rewarded ads with UMP consent (13+,
+not child-directed, PG), the one-time No Ads purchase through Google Play, no
+accounts, own analytics or crash reporting; saves stay in
+`persistentDataPath/checkers/` (`save.json`, `ad-onboarding.txt`,
+`verified-no-ads.json`, each with a backup). 1.0.0 (versionCode 2) has no ads,
+purchases or internet, so push these pages together with 1.1.0, not before. Check
+the permissions of the signed release first. The developer name and email are the
+15 Puzzle values.
 
 ## Chromaze (`chromaze/`)
 

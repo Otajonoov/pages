@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="application-id" content="com.axiomgames.checkers">
-  <meta name="policy-revision" content="checkers-android-1.0.0-2026-12-23">
+  <meta name="policy-revision" content="checkers-android-1.1.0-2026-12-29">
   <meta name="description" content="Privacy information for the Axiom Checkers Android application.">
   <title>Privacy policy — Axiom Checkers</title>
   <link rel="stylesheet" href="../styles.css">
@@ -13,66 +13,82 @@
   <main class="container">
     <nav aria-label="Support navigation"><a href="index.html">Axiom Checkers</a><a href="privacy-policy.html">Privacy policy</a><a href="support.html">Support</a><a href="#uz" hreflang="uz">O‘zbekcha</a></nav>
     <h1>Privacy policy</h1>
-    <p class="meta">Updated: <time datetime="2026-12-23">23 December 2026</time><br>Developer: <strong>Logic Puzzle Games</strong><br>Android package: <code>com.axiomgames.checkers</code></p>
-    <p>This policy covers the Axiom Checkers Android app and these support pages. In short: the app works offline, keeps your games only on your device, and collects and shares no personal data.</p>
+    <p class="meta">Updated: <time datetime="2026-12-29">29 December 2026</time><br>Developer: <strong>Logic Puzzle Games</strong><br>Android package: <code>com.axiomgames.checkers</code></p>
+    <p>This policy covers the Axiom Checkers Android app and these support pages. In short: your games stay on your device, there are no accounts, the app shows ads from Google AdMob, and one optional purchase through Google Play removes them. Google has its own data practices for both services.</p>
+    <p>This text describes version 1.1.0. Version 1.0.0 has no ads and no purchases and does not use the internet.</p>
 
     <h2>1. What the app stores on your device</h2>
-    <p>The app saves your settings (opponent, bot level, colour, match length, move hints, coordinates, sound, vibration, animation and language), the current match and its move history, and your statistics in its own private storage on your device. It also keeps one backup copy of that save so it can recover if the file is damaged. This data never leaves your device through the app.</p>
+    <p>The app saves your settings (opponent, bot level, colour, match length, theme, move hints, coordinates, one-tap moves, animation, sound, vibration, language, and the board and pieces you use), your unfinished games with their moves, the number of games won, drawn and lost against each bot level, and the board sets you have opened in its own private storage on your device. It also keeps one backup copy of that save so it can recover if the file is damaged. The app does not send this game data to us or to the advertising service.</p>
+    <p>For ads and the purchase, the app also stores the number of games you have finished, which decides when ads may start; an ID for each rewarded ad counted towards the Emerald board, so that none counts twice; and, if you buy No Ads, the signed Google Play receipt with its purchase token. The app checks that receipt on your device, so No Ads also works offline.</p>
 
-    <h2>2. What the app does not do</h2>
+    <h2>2. Advertising and consent</h2>
+    <p>The app uses Google Mobile Ads (AdMob) to show a banner at the bottom of the game page and, from time to time, a full-screen ad: after a finished game, or when you tap a button outside a running game. In the Shop you can also choose to watch rewarded ads: five of them open the Emerald board. The app uses Google's User Messaging Platform (UMP) to handle consent. No banner or full-screen ad appears until you have finished your first game, but these services already start when you open the app, so that an ad can be ready later. AdMob can collect and share IP addresses, ad and app interactions, diagnostics and device or account identifiers for advertising, analytics and fraud prevention. This processing by Google is separate from the games saved on your device.</p>
     <ul>
-      <li>It does not use the internet and does not request network permission.</li>
-      <li>It has no ads, no in-app purchases, no accounts and no sign-in.</li>
-      <li>It includes no analytics, crash-reporting or advertising services, from us or from third parties.</li>
-      <li>It does not collect your name, contacts, location, photos, device identifiers or advertising ID.</li>
-      <li>It does not sell or share any data, because it collects none.</li>
+      <li>The app is published for players aged 13 and older and does not ask for your age. Ad requests are not marked as child-directed, and UMP is not told that you are under the age of consent. Only ads rated PG or lower are requested.</li>
+      <li>Ads can be personalized where your consent choices, your Google and device settings and the law allow it. The Google Mobile Ads SDK adds the permissions to use the Android advertising ID, the Topics API and ad attribution (measuring ads). You can reset or delete the advertising ID in your device's Android settings.</li>
+      <li>Where a consent message is required, UMP shows it before any ad is requested. If you must be able to change that choice, an <em>Ad privacy</em> row appears in Settings.</li>
+      <li>After you buy No Ads and the app has confirmed the purchase on your device, it shows no ads and no longer starts the advertising and consent services. The Emerald board opens with the purchase.</li>
     </ul>
+    <p>See Google's <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">AdMob data disclosures</a> and <a href="https://policies.google.com/privacy">privacy policy</a>.</p>
+    <p>The app has no accounts, sign-in or online game features, and we add no analytics or crash-reporting service of our own. We do not receive your name, contacts, location or photos through the app.</p>
 
-    <h2>3. Permissions</h2>
-    <p>The app requests only the vibration permission, used for short haptic feedback when you play. You can turn vibration off in the app's settings. It does not request camera, microphone, storage, contacts or location permissions.</p>
+    <h2>3. The No Ads purchase</h2>
+    <p>No Ads is an optional one-time purchase. Google Play handles the payment under its own terms; we never receive your card or other payment details. Google Play gives the app a signed receipt, and it shows us order information such as the order number, product, price and country.</p>
+    <p>When you open the app, it asks Google Play whether the Google account on your device owns No Ads. This brings the purchase back by itself after a reinstall or on a new device, without a separate button. If a purchase is refunded, ads can return. Refund requests go through Google Play.</p>
 
-    <h2>4. Keeping and deleting your data</h2>
-    <p>Saved data stays on your device until you remove it. <em>Reset statistics</em> on the Statistics page clears all results; the current game is kept. Clearing the app's storage in Android settings, or uninstalling the app, deletes the saved game, settings and statistics. If Android backup or device transfer is turned on for your device, Android may copy app data under Google's own policies; we do not receive those copies.</p>
+    <h2>4. Permissions</h2>
+    <p>The app uses internet and network-state permissions to load ads and reach Google Play, the Google Play billing permission for the No Ads purchase, and the vibration permission for short haptic feedback, which you can turn off in the app's settings. The Google ads library adds the advertising ID, Topics and ad-attribution permissions described in section 2, and permissions that let it finish background work. The app does not request camera, microphone, storage, contacts or location permissions.</p>
 
-    <h2>5. Children</h2>
-    <p>Axiom Checkers is a general-audience game that children can play. It does not ask anyone for personal information, has no chat or online features, and shows no ads.</p>
+    <h2>5. Keeping and deleting your data</h2>
+    <p>Saved data stays on your device until you remove it. Clearing the app's storage in Android settings, or uninstalling the app, deletes your saved games, settings, results, opened boards, game count, rewarded-ad IDs and stored receipt. This does not delete advertising, consent or purchase records held by Google, which are handled under Google's policies; your purchase stays with your Google account. If Android backup or device transfer is turned on for your device, Android may copy app data under Google's own policies; we do not receive those copies.</p>
 
-    <h2>6. Contacting us</h2>
-    <p>If you email support, we receive only what you choose to send, such as your email address and message, and use it only to reply. You can ask us to delete your messages at any time. Please do not send children's names or other personal details. Email: <a href="mailto:otajonoov@gmail.com?subject=Axiom%20Checkers%20privacy">otajonoov@gmail.com</a>.</p>
+    <h2>6. Children</h2>
+    <p>Axiom Checkers is intended for players aged 13 and older. It is not directed to children under 13, and we do not knowingly collect personal information from them. The game does not ask anyone for personal information and has no chat or online features. The No Ads purchase goes through Google Play, where a parent or guardian can require approval for purchases. If you are a parent or guardian and believe a child under 13 has sent us personal information, write to us and we will delete it.</p>
 
-    <h2>7. These pages and changes to this policy</h2>
+    <h2>7. Contacting us</h2>
+    <p>If you email support, we receive only what you choose to send, such as your email address and message, and use it only to reply. You can ask us to delete your messages at any time. Please do not send payment-card details, children's names or other personal details. Email: <a href="mailto:otajonoov@gmail.com?subject=Axiom%20Checkers%20privacy">otajonoov@gmail.com</a>.</p>
+
+    <h2>8. These pages and changes to this policy</h2>
     <p>These static pages are hosted on GitHub Pages and contain no analytics script or contact form. GitHub's own policies apply to its hosting service. If the app's data practices change, we will update this page and its date before releasing that version.</p>
 
     <section id="uz" lang="uz" aria-labelledby="uz-title">
       <h1 id="uz-title">Maxfiylik siyosati</h1>
-      <p class="meta">Yangilangan: <time datetime="2026-12-23">2026-yil 23-dekabr</time><br>Dasturchi: <strong>Logic Puzzle Games</strong><br>Android paketi: <code>com.axiomgames.checkers</code></p>
-      <p>Bu siyosat Axiom Checkers Android ilovasi va ushbu yordam sahifalariga tegishli. Qisqasi: ilova internetsiz ishlaydi, o‘yinlaringiz faqat qurilmangizda saqlanadi, hech qanday shaxsiy ma’lumot yig‘ilmaydi va hech kimga berilmaydi.</p>
+      <p class="meta">Yangilangan: <time datetime="2026-12-29">2026-yil 29-dekabr</time><br>Dasturchi: <strong>Logic Puzzle Games</strong><br>Android paketi: <code>com.axiomgames.checkers</code></p>
+      <p>Bu siyosat Axiom Checkers Android ilovasi va ushbu yordam sahifalariga tegishli. Qisqasi: o‘yinlaringiz qurilmangizda qoladi, hisob qaydnomasi yo‘q, ilovada Google AdMob reklamalari chiqadi, Google Play orqali bitta ixtiyoriy xarid esa ularni o‘chiradi. Google ikkala xizmatda ham ma’lumot bilan o‘z qoidalari asosida ishlaydi.</p>
+      <p>Bu matn 1.1.0 versiyaga tegishli. 1.0.0 versiyada reklama ham, xarid ham yo‘q va u internetdan foydalanmaydi.</p>
 
       <h2>1. Ilova qurilmangizda nimani saqlaydi</h2>
-      <p>Ilova sozlamalar (raqib, bot darajasi, rang, uchrashuv uzunligi, yurish ko‘rsatmalari, koordinatalar, ovoz, tebranish, animatsiya va til), joriy uchrashuv va uning yurishlari hamda statistikani qurilmadagi o‘zining yopiq xotirasida saqlaydi. Fayl buzilsa tiklash uchun bitta zaxira nusxa ham saqlanadi. Ilova bu ma’lumotni qurilmadan tashqariga yubormaydi.</p>
+      <p>Ilova sozlamalar (raqib, bot darajasi, rang, uchrashuv uzunligi, mavzu, yurish ko‘rsatmalari, koordinatalar, bir bosishda yurish, animatsiya, ovoz, tebranish, til, tanlangan doska va donalar), tugamagan partiyalar va ularning yurishlari, har bir bot darajasiga qarshi g‘alaba, durang va mag‘lubiyatlar soni hamda ochilgan doska to‘plamlarini qurilmadagi o‘zining yopiq xotirasida saqlaydi. Fayl buzilsa tiklash uchun bitta zaxira nusxa ham saqlanadi. Ilova bu o‘yin ma’lumotini bizga ham, reklama xizmatiga ham yubormaydi.</p>
+      <p>Reklama va xarid uchun ilova tugatgan partiyalaringiz sonini (reklama qachon boshlanishini shu belgilaydi), Zumrad doskasi uchun sanalgan har bir reklamaning ID’sini (bittasi ikki marta sanalmasligi uchun) va “Reklamasiz”ni sotib olsangiz, Google Play imzolagan chekni xarid tokeni bilan birga saqlaydi. Ilova bu chekni qurilmangizning o‘zida tekshiradi, shuning uchun “Reklamasiz” internetsiz ham ishlaydi.</p>
 
-      <h2>2. Ilova nima qilmaydi</h2>
+      <h2>2. Reklama va rozilik</h2>
+      <p>Ilova o‘yin sahifasining pastida banner va vaqti-vaqti bilan to‘liq ekranli reklama (partiya tugagach yoki davom etayotgan partiyadan tashqarida tugma bosilganda) ko‘rsatish uchun Google Mobile Ads (AdMob), rozilikni boshqarish uchun Google’ning User Messaging Platform (UMP) xizmatidan foydalanadi. Do‘konda xohlasangiz mukofotli reklama ko‘rishingiz mumkin: beshtasi Zumrad doskasini ochadi. Birinchi partiyangiz tugaguncha banner va to‘liq ekranli reklama chiqmaydi, lekin keyin reklama tayyor turishi uchun bu xizmatlar ilova ochilgandayoq ishga tushadi. AdMob reklama, tahlil va firibgarlikning oldini olish uchun IP manzil, reklama va ilova bilan bog‘liq harakatlar, diagnostika hamda qurilma yoki hisob identifikatorlarini yig‘ishi va ulashishi mumkin. Google’ning bu ishi qurilmangizda saqlangan o‘yinlardan alohida.</p>
       <ul>
-        <li>Internetdan foydalanmaydi va tarmoq ruxsatini so‘ramaydi.</li>
-        <li>Reklama, ilova ichidagi xarid, hisob qaydnomasi va kirish (login) yo‘q.</li>
-        <li>Bizning yoki uchinchi tomonning analitika, xatolik hisoboti yoki reklama xizmatlari yo‘q.</li>
-        <li>Ismingiz, kontaktlar, joylashuv, rasmlar, qurilma identifikatorlari yoki reklama ID’sini yig‘maydi.</li>
-        <li>Hech qanday ma’lumotni sotmaydi va ulashmaydi, chunki hech narsa yig‘maydi.</li>
+        <li>Ilova 13 yosh va undan katta o‘yinchilar uchun chiqarilgan va yoshingizni so‘ramaydi. Reklama so‘rovlari bolalar uchun deb belgilanmaydi, UMP’ga ham o‘yinchi rozilik yoshidan kichik deb bildirilmaydi. Faqat PG yoki undan past reytingli reklamalar so‘raladi.</li>
+        <li>Rozilik tanlovingiz, Google va qurilma sozlamalaringiz hamda qonun yo‘l qo‘ygan joyda reklama shaxsiylashtirilgan bo‘lishi mumkin. Google Mobile Ads SDK ilovaga Android reklama ID’si, Topics API va reklamani o‘lchash (ad attribution) ruxsatlarini qo‘shadi. Reklama ID’sini qurilmangizning Android sozlamalarida yangilash yoki o‘chirish mumkin.</li>
+        <li>Rozilik xabari talab qilinadigan joyda UMP uni reklama so‘ralishidan oldin ko‘rsatadi. Tanlovni o‘zgartirish imkoni majburiy bo‘lsa, Sozlamalarda <em>Reklama maxfiyligi</em> qatori paydo bo‘ladi.</li>
+        <li>“Reklamasiz”ni sotib olganingizdan va ilova xaridni qurilmangizda tasdiqlaganidan keyin reklama chiqmaydi, reklama va rozilik xizmatlari ham ishga tushmaydi. Zumrad doskasi xarid bilan birga ochiladi.</li>
       </ul>
+      <p>Batafsil: Google’ning <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">AdMob ma’lumotlari haqidagi sahifasi</a> va <a href="https://policies.google.com/privacy">maxfiylik siyosati</a>.</p>
+      <p>Ilovada hisob qaydnomasi, kirish (login) va onlayn o‘yin yo‘q, o‘zimizning analitika yoki xatolik hisoboti xizmatimizni ham qo‘shmaganmiz. Ilova orqali ismingiz, kontaktlaringiz, joylashuvingiz yoki rasmlaringiz bizga kelmaydi.</p>
 
-      <h2>3. Ruxsatlar</h2>
-      <p>Ilova faqat tebranish ruxsatini so‘raydi: o‘yin paytida qisqa tebranish uchun. Uni ilova sozlamalarida o‘chirib qo‘yish mumkin. Kamera, mikrofon, xotira, kontaktlar yoki joylashuv ruxsatlari so‘ralmaydi.</p>
+      <h2>3. “Reklamasiz” xaridi</h2>
+      <p>“Reklamasiz” — ixtiyoriy, bir martalik xarid. To‘lovni Google Play o‘z shartlari asosida qabul qiladi; karta yoki boshqa to‘lov ma’lumotlaringiz bizga kelmaydi. Google Play ilovaga imzolangan chek beradi, bizga esa buyurtma raqami, mahsulot, narx va mamlakat kabi buyurtma ma’lumotlarini ko‘rsatadi.</p>
+      <p>Ilova ochilganda qurilmangizdagi Google hisobida “Reklamasiz” bor-yo‘qligini Google Play’dan so‘raydi. Shu sabab ilova qayta o‘rnatilganda yoki yangi qurilmada xarid alohida tugmasiz, o‘zi qaytadi. Xarid puli qaytarilsa, reklama yana chiqishi mumkin. Pulni qaytarish so‘rovi Google Play orqali yuboriladi.</p>
 
-      <h2>4. Ma’lumotni saqlash va o‘chirish</h2>
-      <p>Saqlangan ma’lumot siz o‘chirmaguningizcha qurilmada qoladi. Statistika sahifasidagi <em>Statistikani tozalash</em> barcha natijalarni o‘chiradi; joriy o‘yin saqlanib qoladi. Android sozlamalarida ilova xotirasini tozalash yoki ilovani o‘chirish saqlangan o‘yin, sozlamalar va statistikani o‘chiradi. Qurilmangizda Android zaxira nusxasi yoki ko‘chirish yoqilgan bo‘lsa, Android ilova ma’lumotini Google qoidalari asosida nusxalashi mumkin; bu nusxalar bizga kelmaydi.</p>
+      <h2>4. Ruxsatlar</h2>
+      <p>Ilova reklama yuklash va Google Play bilan bog‘lanish uchun internet va tarmoq holati ruxsatlaridan, “Reklamasiz” xaridi uchun Google Play to‘lov ruxsatidan, qisqa tebranish uchun tebranish ruxsatidan foydalanadi; tebranishni ilova sozlamalarida o‘chirib qo‘yish mumkin. Google reklama kutubxonasi 2-bo‘limda aytilgan reklama ID’si, Topics va reklamani o‘lchash ruxsatlarini hamda fon ishini tugatishga kerakli ruxsatlarni qo‘shadi. Kamera, mikrofon, xotira, kontaktlar yoki joylashuv ruxsatlari so‘ralmaydi.</p>
 
-      <h2>5. Bolalar</h2>
-      <p>Axiom Checkers — umumiy auditoriya uchun o‘yin, uni bolalar ham o‘ynashi mumkin. Ilova hech kimdan shaxsiy ma’lumot so‘ramaydi, chat yoki onlayn funksiyalari yo‘q, reklama ko‘rsatmaydi.</p>
+      <h2>5. Ma’lumotni saqlash va o‘chirish</h2>
+      <p>Saqlangan ma’lumot siz o‘chirmaguningizcha qurilmada qoladi. Android sozlamalarida ilova xotirasini tozalash yoki ilovani o‘chirish saqlangan partiyalar, sozlamalar, natijalar, ochilgan doskalar, partiyalar soni, reklama ID’lari va saqlangan chekni o‘chiradi. Bu Google’dagi reklama, rozilik va xarid yozuvlarini o‘chirmaydi, ular Google qoidalariga bo‘ysunadi; xaridingiz Google hisobingizda qoladi. Qurilmangizda Android zaxira nusxasi yoki ko‘chirish yoqilgan bo‘lsa, Android ilova ma’lumotini Google qoidalari asosida nusxalashi mumkin; bu nusxalar bizga kelmaydi.</p>
 
-      <h2>6. Biz bilan bog‘lanish</h2>
-      <p>Bizga email yozsangiz, faqat o‘zingiz yuborgan narsani (email manzilingiz va xabaringizni) olamiz va undan faqat javob berish uchun foydalanamiz. Xabarlaringizni istalgan vaqtda o‘chirishni so‘rashingiz mumkin. Iltimos, bolalarning ismi yoki boshqa shaxsiy ma’lumotlarini yubormang. Email: <a href="mailto:otajonoov@gmail.com?subject=Axiom%20Checkers%20privacy">otajonoov@gmail.com</a>.</p>
+      <h2>6. Bolalar</h2>
+      <p>Axiom Checkers 13 yosh va undan katta o‘yinchilarga mo‘ljallangan. U 13 yoshgacha bo‘lgan bolalarga qaratilmagan va biz ulardan bila turib shaxsiy ma’lumot yig‘maymiz. O‘yin hech kimdan shaxsiy ma’lumot so‘ramaydi, chat yoki onlayn funksiyalari yo‘q. “Reklamasiz” xaridi Google Play orqali o‘tadi, u yerda ota-ona yoki vasiy xaridlar uchun ruxsat so‘ralishini yoqib qo‘yishi mumkin. Ota-ona yoki vasiy bo‘lsangiz va 13 yoshgacha bo‘lgan bola bizga shaxsiy ma’lumot yuborgan deb o‘ylasangiz, bizga yozing, uni o‘chiramiz.</p>
 
-      <h2>7. Sahifalar va siyosat o‘zgarishi</h2>
+      <h2>7. Biz bilan bog‘lanish</h2>
+      <p>Bizga email yozsangiz, faqat o‘zingiz yuborgan narsani (email manzilingiz va xabaringizni) olamiz va undan faqat javob berish uchun foydalanamiz. Xabarlaringizni istalgan vaqtda o‘chirishni so‘rashingiz mumkin. Iltimos, to‘lov kartasi ma’lumotlari, bolalarning ismi yoki boshqa shaxsiy ma’lumotlarini yubormang. Email: <a href="mailto:otajonoov@gmail.com?subject=Axiom%20Checkers%20privacy">otajonoov@gmail.com</a>.</p>
+
+      <h2>8. Sahifalar va siyosat o‘zgarishi</h2>
       <p>Bu statik sahifalar GitHub Pages’da joylashgan, ularda analitika skripti yoki aloqa formasi yo‘q. Hosting xizmatiga GitHub’ning o‘z qoidalari amal qiladi. Ilovaning ma’lumot bilan ishlashi o‘zgarsa, o‘sha versiya chiqishidan oldin bu sahifa va sanasi yangilanadi.</p>
     </section>
 
